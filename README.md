@@ -1,6 +1,8 @@
 # starlink-grpc-tools
 This repository has a handful of tools for interacting with the [gRPC](https://grpc.io/) service implemented on the Starlink user terminal (AKA "the dish").
 
+Ukrainian documentation: [README.uk.md](README.uk.md). Step-by-step usage of each tool: [HOWTO.uk.md](HOWTO.uk.md).
+
 For more information on what Starlink is, see [starlink.com](https://www.starlink.com/) and/or the [r/Starlink subreddit](https://www.reddit.com/r/Starlink/).
 
 ## Prerequisites / Installation
